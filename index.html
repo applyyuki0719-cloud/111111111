@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日本妖怪文化知識庫｜教學簡報</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+    .deck {
+      width: 90%;
+      max-width: 960px;
+      height: 78vh;
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid #334155;
+      border-radius: 20px;
+      padding: 48px 56px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+    .slide { display: none; height: 100%; flex-direction: column; justify-content: center; animation: fadeIn 0.35s ease; }
+    .slide.active { display: flex; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .tag {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      width: fit-content;
+    }
+    h1 { font-size: 2.6rem; line-height: 1.3; margin-bottom: 20px; color: #f1f5f9; }
+    h2 { font-size: 2rem; margin-bottom: 24px; color: #7dd3fc; border-bottom: 2px solid #334155; padding-bottom: 12px; }
+    p.subtitle { font-size: 1.25rem; color: #cbd5e1; line-height: 1.7; }
+    ul { list-style: none; display: flex; flex-direction: column; gap: 18px; }
+    li {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      padding-left: 28px;
+      position: relative;
+      color: #e2e8f0;
+    }
+    li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: #38bdf8;
+    }
+    li strong { color: #fde047; }
+    .note-box {
+      margin-top: 24px;
+      background: rgba(15, 23, 42, 0.7);
+      border-left: 4px solid #f59e0b;
+      padding: 14px 18px;
+      border-radius: 8px;
+      font-size: 1rem;
+      color: #fcd34d;
+    }
+    .controls {
+      width: 90%;
+      max-width: 960px;
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    button {
+      background: #334155;
+      color: #f8fafc;
+      border: 1px solid #475569;
+      padding: 10px 22px;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    button:hover { background: #38bdf8; color: #0f172a; font-weight: bold; }
+    .counter { color: #94a3b8; font-size: 1rem; letter-spacing: 1px; }
+  </style>
+</head>
+<body>
+
+  <div class="deck">
+    <!-- 第 1 頁：封面 -->
+    <div class="slide active">
+      <span class="tag">LLM Wiki 知識庫專題簡報</span>
+      <h1>日本妖怪文化與民俗傳說</h1>
+      <p class="subtitle">從自然敬畏、宗教信仰到現代大眾文化的演變<br>收錄主題：河童、天狗、雪女、鬼、狐與狐妖</p>
+      <div class="note-box">💡 操作提示：點擊下方按鈕，或使用鍵盤左右方向鍵（← / →）切換投影片</div>
+    </div>
+
+    <!-- 第 2 頁：河童 -->
+    <div class="slide">
+      <span class="tag">01 / 水域傳說</span>
+      <h2>河童（かっぱ）——與水域相關的妖怪</h2>
+      <ul>
+        <li><strong>棲息與特徵：</strong>居於河川、池塘與沼澤，頭頂有需保持濕潤的碟狀凹處（奇幻想像）。</li>
+        <li><strong>環境警示：</strong>民間故事常藉由河童提醒人們注意水域安全。</li>
+        <li><strong>多元互動：</strong>包含與人類比試相撲或交換知識的故事，並非純粹恐怖形象。</li>
+        <li><strong>現代轉化：</strong>活躍於地方祭典、兒童繪本與觀光吉祥物。</li>
+      </ul>
+      <div class="note-box">📌 資料提醒：各地外貌與習性版本不同，引用時需標明資料來源版本。</div>
+    </div>
+
+    <!-- 第 3 頁：天狗 -->
+    <div class="slide">
+      <span class="tag">02 / 山岳信仰</span>
+      <h2>天狗（てんぐ）——山林與修行文化</h2>
+      <ul>
+        <li><strong>文化背景：</strong>與深山、森林及「修驗道」等山岳修行文化緊密相連。</li>
+        <li><strong>形象演變：</strong>從烏鴉般的鳥形，演變為著修行服、持團扇與長鼻子的外貌。</li>
+        <li><strong>雙面性格：</strong>具有神通力與變化能力考驗進山者，有時也被描寫為驕傲自負。</li>
+        <li><strong>藝術傳承：</strong>橫跨傳統繪畫、戲劇，至今仍是現代動漫遊戲常見角色。</li>
+      </ul>
+    </div>
+
+    <!-- 第 4 頁：雪女 -->
+    <div class="slide">
+      <span class="tag">03 / 雪國傳說</span>
+      <h2>雪女（ゆきおんな）——雪夜中的神祕存在</h2>
+      <ul>
+        <li><strong>出現情境：</strong>常現身於暴風雪夜與寒冷山路，反映人們對嚴寒自然的敬畏。</li>
+        <li><strong>視覺氛圍：</strong>白衣、長髮與寂靜雪景，兼具令人畏懼與哀愁神祕的氣質。</li>
+        <li><strong>故事雙軸：</strong>既有使旅人迷途的考驗，也有著重人類約定、秘密與情感衝突的版本。</li>
+        <li><strong>重要文本：</strong>小泉八雲《怪談》(1904) 促成近代廣泛流傳，但非唯一正統版本。</li>
+      </ul>
+    </div>
+
+    <!-- 第 5 頁：鬼 -->
+    <div class="slide">
+      <span class="tag">04 / 異界與習俗</span>
+      <h2>鬼（おに）——災厄象徵與角色轉變</h2>
+      <ul>
+        <li><strong>經典外貌：</strong>頭上長角、身形強壯、膚色鮮明並穿著虎皮腰布。</li>
+        <li><strong>節分驅邪：</strong>象徵災厄與疾病，民間透過「豆まき」（撒豆）儀式驅鬼迎福。</li>
+        <li><strong>形象多樣性：</strong>在不同時代與故事中，也能成為守護者、受懲罰者或悲劇角色。</li>
+        <li><strong>跨媒介演變：</strong>從傳統繪卷、能樂一路轉化為現代漫畫中的多元詮釋。</li>
+      </ul>
+    </div>
+
+    <!-- 第 6 頁：狐與狐妖 -->
+    <div class="slide">
+      <span class="tag">05 / 動物與信仰</span>
+      <h2>狐與狐妖（きつね）——三重概念辨析</h2>
+      <ul>
+        <li><strong>現實動物：</strong>自然界中與人類農業生活密切接觸的野生狐狸。</li>
+        <li><strong>稻荷神使者：</strong>稻荷神社中的狐狸石像是「神的使者」，不應簡化為稻荷神本身。</li>
+        <li><strong>變化狐妖：</strong>傳說中能化身成人、報恩或捉弄旅人，並有狐火、狐憑等說法。</li>
+        <li><strong>研究重點：</strong>切勿將自然動物、神社信仰使者與民間變化妖怪混為一談。</li>
+      </ul>
+    </div>
+
+    <!-- 第 7 頁：總結與來源 -->
+    <div class="slide">
+      <span class="tag">總結與參考文獻</span>
+      <h2>妖怪文化觀察總結</h2>
+      <ul>
+        <li><strong>自然與社會投射：</strong>妖怪反映了人類對水域、山林、嚴寒與疾病的敬畏與想像。</li>
+        <li><strong>版本與脈絡意識：</strong>口傳故事、文學改寫（如小泉八雲）與現代動漫各有不同詮釋。</li>
+        <li><strong>資料來源：</strong>Museum of International Folk Art、Japan Foundation、Tokugawa Art Museum、Lafcadio Hearn《Kwaidan》。</li>
+      </ul>
+      <div class="note-box">查閱日期：2026-12-23 ｜ 由 LLM Wiki 自動化工作流生成</div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button onclick="changeSlide(-1)">← 上一頁</button>
+    <span class="counter" id="counter">1 / 7</span>
+    <button onclick="changeSlide(1)">下一頁 →</button>
+  </div>
+
+  <script>
+    let current = 0;
+    const slides = document.querySelectorAll('.slide');
+    const counter = document.getElementById('counter');
+
+    function showSlide(index) {
+      slides.forEach((s, i) => s.classList.toggle('active', i === index));
+      counter.textContent = `${index + 1} / ${slides.length}`;
+    }
+
+    function changeSlide(step) {
+      current = (current + step + slides.length) % slides.length;
+      showSlide(current);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') changeSlide(1);
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+    });
+  </script>
+</body>
+</html>
